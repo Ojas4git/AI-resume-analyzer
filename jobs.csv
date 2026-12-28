@@ -1,5 +1,16 @@
 role,skills
-Data Scientist,python machine learning data analysis pandas numpy
-Web Developer,html css javascript react node
-Data Analyst,excel sql data visualization powerbi
-AI Engineer,python deep learning neural networks tensorflow
+Data Scientist,python;machine learning;data analysis;pandas;numpy;statistics;scikit-learn;sql
+Web Developer,html;css;javascript;react;node.js;git;rest api
+Data Analyst,excel;sql;data visualization;power bi;statistics;python;tableau
+AI Engineer,python;deep learning;neural networks;tensorflow;pytorch;computer vision;nlp
+Machine Learning Engineer,python;machine learning;scikit-learn;docker;aws;mlops;git;rest api
+Computer Vision Engineer,python;computer vision;opencv;deep learning;tensorflow;pytorch;cnn
+NLP Engineer,python;nlp;deep learning;transformers;pytorch;llm
+Data Engineer,python;sql;etl;spark;aws;airflow;docker
+Backend Developer,python;java;sql;rest api;docker;git;node.js
+DevOps Engineer,linux;docker;kubernetes;aws;ci/cd;git
+Mechanical Design Engineer,cad;solidworks;autocad;catia;gd&t;fea;manufacturing
+CAE Simulation Engineer,fea;cfd;ansys;matlab;thermodynamics;cad
+Manufacturing Engineer,manufacturing;lean;six sigma;cad;quality control;excel
+Automotive / EV Engineer,matlab;simulink;thermodynamics;control systems;battery management;python
+Robotics Engineer,python;c++;ros;control systems;computer vision;matlab
